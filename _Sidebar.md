@@ -28,7 +28,7 @@
     - [Cow poopy](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Cowpoopy)
     - [Greetings](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Greetings)
     - [*Rebel*](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Rebel)
-    - ## [Slash commands](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Slashcommand)
+    - ### [Slash commands](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Slashcommand)
         - [Whisper](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Whisper)
 - ## [Sadie](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/sadie)
     - Punch
