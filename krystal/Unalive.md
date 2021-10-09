@@ -1,8 +1,8 @@
-### Activation
+## Activation
 Activated by messages with the pattern
 > Krystal + [activation word]
 
-#### Activation words
+## Activation words
 - Kill
 - Beat
 - Punch
@@ -14,5 +14,15 @@ Activated by messages with the pattern
 - Exterminate
 - [/end.+?suffering/i](https://en.wikipedia.org/wiki/Regular_expression "Regex")
 
-#### Target
-This command has an optional target
+## Target
+This command has an [optional target](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Command_target#optional-target "Optional target")
+
+## Response
+### If no target was chosen
+> Krystal will respond to this command by sending a [static image](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#static-images "Static images") in the same channel in which it was called
+> 
+> ![Static image sent as a response](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/blob/master/assets/krystal/kill/kill.png)
+
+
+### If a target was chosen
+> Krystal will repond to this command by sending a [custom image]()https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#custom-images "Custom images") in the same channel in which it was called.
