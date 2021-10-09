@@ -1,21 +1,21 @@
-Home
+# [Home](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki)
 
-Krystal
+# [Krystal](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/krystal)
+- Unalive
+
+# [Sadie](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/sadie)
+- Punch
+
+# [Ray](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/ray)
 -
 
-Sadie
+# [Eli](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/eli)
 -
 
-Ray
+# [Cerberus](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/cerberus)
 -
 
-Eli
--
+# [D20](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/d20)
+- Card
 
-Cerberus
--
-
-D20
--
-
-Server
+# [Trivium Comics' discord server](https://discord.com/invite/sF6Hupjf8S)
