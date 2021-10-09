@@ -36,4 +36,4 @@ This command has an [optional target][optionaltarget]
 [example1]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/blob/master/assets/krystal/kill/kill.png
 [example2]: images/unalive.png
 [optionaltarget]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Target#optional-target "Optional target"
-[regex]: https://en.wikipedia.org/wiki/Regular_expression "Regex"
+[regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions "Regex"
