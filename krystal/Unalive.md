@@ -19,10 +19,12 @@ This command has an [optional target](https://github.com/PrincessCyanMarine/Triv
 
 ## Response
 ### If no target was chosen
-> Krystal will respond to this command by sending a [static image](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#static-images "Static images") in the same channel in which it was called
+> Krystal will respond to this command by sending the following [static image](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#static-images "Static images") in the same channel in which it was called
 > 
-> ![Static image sent as a response](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/blob/master/assets/krystal/kill/kill.png)
+> ![The static image sent as a response consists of the character Krystal using shooting a minigun pointed to the left of the image](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/blob/master/assets/krystal/kill/kill.png)
 
 
 ### If a target was chosen
 > Krystal will repond to this command by sending a [custom image]()https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#custom-images "Custom images") in the same channel in which it was called.
+>
+> ![alt](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/image_unalive)
