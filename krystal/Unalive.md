@@ -31,8 +31,8 @@ This command has an [optional target][optionaltarget]
 > ![The custom image sent as a response consists of the character Krystal shootinh at the player with either a minigun or a pistol. In the example image, she uses a minigun][example2]
 
 
-[customimage]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#custom-images "Custom images"
-[staticimage]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#static-images "Static images"
+[customimage]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#static-image "Custom images"
+[staticimage]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#static-image "Static images"
 [example1]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/blob/master/assets/krystal/kill/kill.png
 [example2]: images/unalive.png
 [optionaltarget]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Target#optional-target "Optional target"
