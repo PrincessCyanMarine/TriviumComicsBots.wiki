@@ -1,5 +1,5 @@
 - ## [Home](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki)
-
+- ## [Target](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Command_target)
 - ## [Krystal](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/krystal)
     - [Yeet](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Yeet)
     - [Pfft](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Pfft)
