@@ -25,7 +25,7 @@ This command has an [optional target](https://github.com/PrincessCyanMarine/Triv
 
 
 ### If a target was chosen
-> Krystal will repond to this command by sending a [custom image]()https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#custom-images "Custom images") in the same channel in which it was called.
+> Krystal will repond to this command by sending a [custom image](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#custom-images "Custom images") in the same channel in which it was called.
 >
 > Example of the command in use:
 > ![The custom image sent as a response consists of the character Krystal shootinh at the player with either a minigun or a pistol. In the example image, she uses a minigun](images/unalive.png)
