@@ -1,4 +1,4 @@
-- ## [Home](.)
+- ## [Home](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/)
 - ### [Target](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Target)
 - ### [Response](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Response)
 - ## [Krystal](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/krystal)
