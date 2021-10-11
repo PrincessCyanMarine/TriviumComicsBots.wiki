@@ -1,5 +1,5 @@
 - ## [Home](.)
-- ### [Target](./Targe)
+- ### [Target](./Target)
 - ### [Response](./Response)
 - ## [Krystal](./krystal)
     - [Yeet](./Yeet)
@@ -30,8 +30,8 @@
     - [Cow poopy](./Cowpoopy)
     - [Greetings](./Greetings)
     - [*Rebel*](./Rebel)
-    - ### [Slash commands](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Slashcommand)
-        - [Whisper](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Whisper)
+    - ### [Slash commands](./Slashcommand)
+        - [Whisper](./Whisper)
 
 - ## [Sadie](./sadie)
     - Waifu
