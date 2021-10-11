@@ -8,18 +8,18 @@ Some commands with text responses
 - [Weeb][Weeb]
 - [Whisper][Whisper]
 
-# Static image
-The response will always be the same image(s), usually for [targetless][target] commands
+# Static attachment
+The response will always be the same attachment(s), usually for [targetless][target] commands
 
-Some commands with static image responses
+Some commands with static attachment responses
 - [Run][Run]
 - [Swim][Swim]
 - [Crash][Crash]
 
-# Custom image
-The response is an image that may change depending on a condition, usually the [target][target]
+# Custom attachment
+The response is an attachment that may change depending on a condition, usually the [target][target]
 
-Some commands with custom image responses
+Some commands with custom attachment responses
 - [Unalive][Unalive]
 - [Kick][Kick]
 - [Card][Card]

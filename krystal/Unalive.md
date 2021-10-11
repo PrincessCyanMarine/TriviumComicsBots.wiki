@@ -19,13 +19,13 @@ This command has an [optional target][optionaltarget]
 
 ## Response
 ### If no target was chosen
-> Krystal will respond to this command by sending the following [static image][staticimage] in the same channel in which it was called
+> Krystal will respond to this command by sending the following [static image][staticattachment] in the same channel in which it was called
 > 
 > ![The static image sent as a response consists of the character Krystal shooting a minigun pointed to the left of the image][example1]
 
 
 ### If a target was chosen
-> Krystal will repond to this command by sending a [custom image][customimage] in the same channel in which it was called.
+> Krystal will repond to this command by sending a [custom image][customattachment] in the same channel in which it was called.
 >
 > Example of the command in use:
 > ![The custom image sent as a response consists of the character Krystal shootinh at the player with either a minigun or a pistol. In the example image, she uses a minigun][example2]
@@ -37,8 +37,8 @@ This command has an [optional target][optionaltarget]
 > Krystal will also refuse to attack someone she was [asked to spare][spare]
 
 
-[customimage]: ./response#static-image "Custom images"
-[staticimage]: ./response#static-image "Static images"
+[customattachment]: ./response#static-attachment "Custom attachments"
+[staticattachment]: ./response#static-attachment "Static attachments"
 [example1]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/blob/master/assets/krystal/kill/kill.png
 [example2]: images/unalive.png
 [spare]: ./Spare#Spared_player "Spared player"
