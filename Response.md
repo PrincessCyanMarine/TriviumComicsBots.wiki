@@ -26,17 +26,17 @@ Some commands with custom image responses
 
 
 
-[target]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Target "Target"
+[target]: ./Target "Target"
 
-[Unalive]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Unalive
-[Kick]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Kick
-[Card]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Card
-[Run]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Run
-[Swim]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Swim
-[Crash]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Crash
-[Ping]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Ping
-[Weeb]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Weeb
-[Whisper]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Whisper
+[Unalive]: ./Unalive
+[Kick]: ./Kick
+[Card]: ./Card
+[Run]: ./Run
+[Swim]: ./Swim
+[Crash]: ./Crash
+[Ping]: ./Ping
+[Weeb]: ./Weeb
+[Whisper]: ./Whisper
 
 
 

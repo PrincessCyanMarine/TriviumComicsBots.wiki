@@ -37,10 +37,10 @@ This command has an [optional target][optionaltarget]
 > Krystal will also refuse to attack someone she was [asked to spare][spare]
 
 
-[customimage]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#static-image "Custom images"
-[staticimage]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/response#static-image "Static images"
+[customimage]: ./response#static-image "Custom images"
+[staticimage]: ./response#static-image "Static images"
 [example1]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/blob/master/assets/krystal/kill/kill.png
 [example2]: images/unalive.png
-[spare]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Spare "Spared player"
-[optionaltarget]: https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Target#optional-target "Optional target"
+[spare]: ./Spare#Spared_player "Spared player"
+[optionaltarget]: ./Target#optional-target "Optional target"
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions "Regex"

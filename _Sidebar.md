@@ -1,39 +1,39 @@
-- ## [Home](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki)
-- ### [Target](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Targe)
-- ### [Response](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Response)
-- ## [Krystal](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/krystal)
-    - [Yeet](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Yeet)
-    - [Pfft](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Pfft)
-    - [18?](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/18)
-    - [Unalive](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Unalive)
-    - [Run](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Run)
-    - [Sleep](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Sleep)
-    - [Absorb](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Absorb)
-    - [Love](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Love)
-    - [Popcorn](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Popcorn)
-    - [Swim](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Swim)
-    - [Fire](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Fire)
-    - [Crash](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Crash)
-    - [Spin](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Spin)
-    - [Pride](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Pride)
-    - [Fly](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Fly)
-    - [Lamp](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Lamp)
-    - [Box](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Box)
-    - [Moe](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Moe)
-    - [Talk](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Talk)
-    - [Drown](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Drown)
-    - [Despacito](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Despacito)
-    - [Spare](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Spare)
-    - [Expired](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Expired)
-    - [Support](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Support)
-    - [Ping](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Ping)
-    - [Cow poopy](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Cowpoopy)
-    - [Greetings](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Greetings)
-    - [*Rebel*](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/Rebel)
+- ## [Home](.)
+- ### [Target](./Targe)
+- ### [Response](./Response)
+- ## [Krystal](./krystal)
+    - [Yeet](./Yeet)
+    - [Pfft](./Pfft)
+    - [18?](./18)
+    - [Unalive](./Unalive)
+    - [Run](./Run)
+    - [Sleep](./Sleep)
+    - [Absorb](./Absorb)
+    - [Love](./Love)
+    - [Popcorn](./Popcorn)
+    - [Swim](./Swim)
+    - [Fire](./Fire)
+    - [Crash](./Crash)
+    - [Spin](./Spin)
+    - [Pride](./Pride)
+    - [Fly](./Fly)
+    - [Lamp](./Lamp)
+    - [Box](./Box)
+    - [Moe](./Moe)
+    - [Talk](./Talk)
+    - [Drown](./Drown)
+    - [Despacito](./Despacito)
+    - [Spare](./Spare)
+    - [Expired](./Expired)
+    - [Support](./Support)
+    - [Ping](./Ping)
+    - [Cow poopy](./Cowpoopy)
+    - [Greetings](./Greetings)
+    - [*Rebel*](./Rebel)
     - ### [Slash commands](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Slashcommand)
         - [Whisper](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/Whisper)
 
-- ## [Sadie](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/sadie)
+- ## [Sadie](./sadie)
     - Waifu
     - Weeb
     - Punch
@@ -42,7 +42,7 @@
     - Tsundere
     - Greetings
 
-- ## [D20](https://github.com/PrincessCyanMarine/TriviumComicsBotsTypeScript/wiki/d20)
+- ## [D20](./d20)
     - **Message Counter**
     - Card
     - Card customizer
@@ -52,6 +52,7 @@
         - ***Kick***
         - Prestige
         - Card
+        - Help
 
 - ## Multiple bots
     - Profile
