@@ -26,5 +26,5 @@ This command has an [optional target][optionaltarget]
 Krystal will remember the last player she was asked to spare and won't attack that player until asked to spare someone else 
 
 [optionaltarget]: ./Target#optional-target "Optional target"
-[textresponse]: ./wiki/Response#text "Text response"
+[textresponse]: ./Response#text "Text response"
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions "Regex"
