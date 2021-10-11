@@ -31,7 +31,9 @@ This command has an [optional target][optionaltarget]
 > ![The custom image sent as a response consists of the character Krystal shootinh at the player with either a minigun or a pistol. In the example image, she uses a minigun][example2]
 > 
 > If the target is the player that activated the command there's a 10% chance that Krystal will respond by saying "I do not condone suicide"
+>
 > Krystal will refuse to attack any of the main cast (except for Ray)
+>
 > Krystal will also refuse to attack someone she was [asked to spare][spare]
 
 
