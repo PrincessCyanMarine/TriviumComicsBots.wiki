@@ -16,6 +16,13 @@
 - The first argument matches one of the guild's names
 
 
+<!-- 
+## Why join a guild
+- Every message you send counts points for your guild
+- At the end of the month if your guild was first place, you will receive a badge on your card 
+-->
+
+
 
 
 
