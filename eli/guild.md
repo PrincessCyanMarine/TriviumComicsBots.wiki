@@ -2,7 +2,7 @@
 > !guild {optional argument}
 
 ## Response
-### Eli responds with a list of available guild if
+### Eli responds with a list of available guilds if
 - There're no arguments and the player isn't in a guild yet
 - The first argument is "available"
 - The first argument isn't "available" or "ranking" and the player isn't in a guild yet
