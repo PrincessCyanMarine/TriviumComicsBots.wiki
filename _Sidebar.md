@@ -42,6 +42,12 @@
     - Tsundere
     - Greetings
 
+- ## [Ray](https://github.com/PrincessCyanMarine/TriviumComicsBots/wiki/ray)
+    - Roll
+
+- ## [Eli](https://github.com/PrincessCyanMarine/eli)
+    - [Guild](https://github.com/PrincessCyanMarine/TriviumComicsBots/wiki/guild)
+
 - ## [D20](https://github.com/PrincessCyanMarine/TriviumComicsBots/wiki/d20)
     - **Message Counter**
     - Card
