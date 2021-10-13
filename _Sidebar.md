@@ -43,7 +43,7 @@
     - Greetings
 
 - ## [Ray](https://github.com/PrincessCyanMarine/TriviumComicsBots/wiki/ray)
-    - Roll
+    - [Roll](https://github.com/PrincessCyanMarine/TriviumComicsBots/wiki/roll)
 
 - ## [Eli](https://github.com/PrincessCyanMarine/eli)
     - [Guild](https://github.com/PrincessCyanMarine/TriviumComicsBots/wiki/guild)
