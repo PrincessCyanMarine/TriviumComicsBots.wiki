@@ -29,4 +29,4 @@ Ray rolls x dice of y sides and sends a [text][textresponse] with the results
 
 
 [textresponse]: response#text
-[staticattachment]: response#Static_attachment
+[staticattachment]: response#static-attachment
