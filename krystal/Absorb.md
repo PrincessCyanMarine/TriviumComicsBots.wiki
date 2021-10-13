@@ -18,6 +18,7 @@ This command has an [optional target][optionaltarget]
 > Krystal will repond to this command by sending a [custom image][customattachment] in the same channel in which it was called.
 >
 > Example of the command in use:
+> 
 > ![A][example2]
 
 [customattachment]: ./response#static-attachment "Custom attachments"
