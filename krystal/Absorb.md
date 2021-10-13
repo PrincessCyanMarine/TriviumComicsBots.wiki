@@ -25,6 +25,5 @@ This command has an [optional target][optionaltarget]
 [staticattachment]: ./response#static-attachment "Static attachments"
 [example1]: https://github.com/PrincessCyanMarine/TriviumComicsBots/blob/master/assets/krystal/absorb/absorb.png
 [example2]: images/absorb.png
-[spare]: ./Spare#Spared_player "Spared player"
 [optionaltarget]: ./Target#optional-target "Optional target"
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions "Regex"
